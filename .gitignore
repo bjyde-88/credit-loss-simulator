@@ -2,3 +2,8 @@ checks.py
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
+
+# scratch files written by the QuantEcon notebook
+notebooks/newfile.txt
+notebooks/output*.txt
+notebooks/us_cities.txt

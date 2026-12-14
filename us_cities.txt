@@ -1,9 +1,0 @@
-new york: 8244910
-los angeles: 3844829
-chicago: 2896016
-houston: 1953631
-philadelphia: 1517550
-phoenix: 1513367
-san antonio: 1409019
-san diego: 1355896
-dallas: 1257676
